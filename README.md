@@ -33,8 +33,6 @@ Throughout the development of this project, I have sought inspiration from a piv
 
 ## Badges
 
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)
 
 ## Project Learnings
 
@@ -48,11 +46,7 @@ Throughout the development of this project, I have sought inspiration from a piv
 The project was successful in answering the set of questions about an E-commerce Store's performance. The results of the project can be found in result.txt file.
 
 
-<!--## How to Contribute
 
-If you created an application or package and would like other developers to contribute it, you can include guidelines for how to do so. The [Contributor Covenant](https://www.contributor-covenant.org/) is an industry standard, but you can always write your own if you'd prefer.-->
-
-<!-- ## Questions Answered
 
 The following questions are answered by the project:
 
